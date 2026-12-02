@@ -1,28 +1,28 @@
 id,status,http_status,bytes,pages,sha256,source_url,details
-RSP-001,not_checked_this_run,,,,,https://www.jstage.jst.go.jp/article/tastj/12/ists29/12_Tm_1/_pdf/-char/en,Rotating batch selection; this source was not tested in this run
-RSP-002,not_checked_this_run,,,,,https://zenodo.org/records/5710284/files/IJASAR-2470-4415-07-201.pdf,Rotating batch selection; this source was not tested in this run
-RSP-003,not_checked_this_run,,,,,https://www.matec-conferences.org/articles/matecconf/pdf/2018/12/matecconf_icmme2018_03001.pdf,Rotating batch selection; this source was not tested in this run
-RSP-004,not_checked_this_run,,,,,https://journals.ekb.eg/article_35124_d8b840079128b819cbe0c939d5ff6a63.pdf,Rotating batch selection; this source was not tested in this run
-RSP-005,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20150021412/downloads/20150021412.pdf,Rotating batch selection; this source was not tested in this run
+RSP-001,failed,200,3570664,,,https://www.jstage.jst.go.jp/article/tastj/12/ists29/12_Tm_1/_pdf/-char/en,"ValueError: Encrypted PDF, cannot validate"
+RSP-002,downloaded_validated,200,1043669,6,6ccd3663c30dd7fd351f9969c8ee22268d1a429dbd5ee231c412482ba23a886e,https://zenodo.org/records/5710284/files/IJASAR-2470-4415-07-201.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-003,failed,403,,,,https://www.matec-conferences.org/articles/matecconf/pdf/2018/12/matecconf_icmme2018_03001.pdf,HTTPError: HTTP Error 403: Forbidden
+RSP-004,failed,,,,,https://journals.ekb.eg/article_35124_d8b840079128b819cbe0c939d5ff6a63.pdf,URLError: <urlopen error timed out>
+RSP-005,downloaded_validated,200,252752,2,eb94af2306275a2de4862815af1d2d7d2dd9aa6567eb4b148a6b28ada874c1ea,https://ntrs.nasa.gov/api/citations/20150021412/downloads/20150021412.pdf,PDF structure and page count validated; article identity not reviewed
 RSP-006,skipped_no_pdf,,,,,https://www.sciencedirect.com/science/article/pii/S0010218021003060,No public PDF listed at original source
-RSP-007,not_checked_this_run,,,,,https://eprints.kingston.ac.uk/id/eprint/36191/1/Volkov-K-36191-AAM.pdf,Rotating batch selection; this source was not tested in this run
-RSP-008,not_checked_this_run,,,,,https://www.koreascience.kr/article/JAKO201610254116263.pdf,Rotating batch selection; this source was not tested in this run
-RSP-009,not_checked_this_run,,,,,https://arxiv.org/pdf/2411.19792,Rotating batch selection; this source was not tested in this run
-RSP-010,not_checked_this_run,,,,,https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143121/1.A33656.pdf?sequence=1,Rotating batch selection; this source was not tested in this run
-RSP-011,not_checked_this_run,,,,,https://journals.library.torontomu.ca/index.php/ictea/article/download/1197/1204/6267,Rotating batch selection; this source was not tested in this run
+RSP-007,failed,,,,,https://eprints.kingston.ac.uk/id/eprint/36191/1/Volkov-K-36191-AAM.pdf,URLError: <urlopen error [Errno -2] Name or service not known>
+RSP-008,downloaded_validated,200,1429155,8,95682b070a0d3df7009da2e6104007ca7bd9d18eb2fc930710afc43ae0976972,https://www.koreascience.kr/article/JAKO201610254116263.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-009,downloaded_validated,200,2830339,26,0a80b2334a589816871b4ca58951adc19d76cf0d108e5bcb1b59275b81dbe1b0,https://arxiv.org/pdf/2411.19792,PDF structure and page count validated; article identity not reviewed
+RSP-010,failed,200,1910,,,https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143121/1.A33656.pdf?sequence=1,ValueError: Response does not start with a PDF header
+RSP-011,downloaded_validated,200,879522,3,5b9a4f9e65cfdaf1aee334000e5a4bd3e1ebe6a9930156599f6ae1bdab948121,https://journals.library.torontomu.ca/index.php/ictea/article/download/1197/1204/6267,PDF structure and page count validated; article identity not reviewed
 RSP-012,skipped_no_pdf,,,,,https://doi.org/10.1080/17436753.2018.1509175,No public PDF listed at original source
-RSP-013,not_checked_this_run,,,,,https://iieta.org/sites/default/files/pdf/2019-06/36.03_38.pdf,Rotating batch selection; this source was not tested in this run
+RSP-013,downloaded_validated,200,1283195,5,07314a2416d5c865334a7e9a78d9b8b149ecb045eea5f4e9d01033bc44a2d5cd,https://iieta.org/sites/default/files/pdf/2019-06/36.03_38.pdf,PDF structure and page count validated; article identity not reviewed
 RSP-014,skipped_no_pdf,,,,,https://doi.org/10.35940/ijitee.a8117.119119,No public PDF listed at original source
-RSP-015,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20230006855/downloads/NASA%20TP%2020230006855%202023.05.08.pdf,Rotating batch selection; this source was not tested in this run
-RSP-016,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19650006344/downloads/19650006344.pdf,Rotating batch selection; this source was not tested in this run
-RSP-017,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19750009792/downloads/19750009792.pdf,Rotating batch selection; this source was not tested in this run
-RSP-018,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19710016361/downloads/19710016361.pdf,Rotating batch selection; this source was not tested in this run
-RSP-019,not_checked_this_run,,,,,https://arxiv.org/pdf/1602.02333,Rotating batch selection; this source was not tested in this run
-RSP-020,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19700009276/downloads/19700009276.pdf,Rotating batch selection; this source was not tested in this run
-RSP-021,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19690018398/downloads/19690018398.pdf,Rotating batch selection; this source was not tested in this run
-RSP-022,not_checked_this_run,,,,,https://elib.dlr.de/87623/1/rocket_ballon_2013_shefex.pdf,Rotating batch selection; this source was not tested in this run
-RSP-023,not_checked_this_run,,,,,https://www.ideals.illinois.edu/items/14484/bitstreams/51394/data.pdf,Rotating batch selection; this source was not tested in this run
-RSP-024,not_checked_this_run,,,,,https://amsdottorato.unibo.it/id/eprint/9878/1/PhD_Thesis.pdf,Rotating batch selection; this source was not tested in this run
+RSP-015,downloaded_validated,200,9319912,204,2420152937522d053fcb78813ba944181882f7e5314919d47e692610fbe90495,https://ntrs.nasa.gov/api/citations/20230006855/downloads/NASA%20TP%2020230006855%202023.05.08.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-016,failed,200,,,,https://ntrs.nasa.gov/api/citations/19650006344/downloads/19650006344.pdf,ValueError: Source declares file larger than the 40 MB cap
+RSP-017,downloaded_validated,200,1702843,52,8a397bafbf50d8eac11dbc49dbe738c6cfb4d1c802fb05eaf0ebcff11c6f1c3d,https://ntrs.nasa.gov/api/citations/19750009792/downloads/19750009792.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-018,downloaded_validated,200,10943511,150,21da143bdf3ed1a3953cae255faa8868e2a5e3ab376a6654129c9230359fab34,https://ntrs.nasa.gov/api/citations/19710016361/downloads/19710016361.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-019,downloaded_validated,200,7543581,16,f6f1055e7e8b590dd28601f409bab60534e61dbfcfb362b2ad27d229a2cdde4a,https://arxiv.org/pdf/1602.02333,PDF structure and page count validated; article identity not reviewed
+RSP-020,downloaded_validated,200,1720689,40,02216d0f06a9cb0e4cbb4cb744228f76a3afba546f1f6f91da19a44cddbd9a6c,https://ntrs.nasa.gov/api/citations/19700009276/downloads/19700009276.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-021,downloaded_validated,200,509752,18,9c87c650a84d3b7028607ceb44917d96df710e3b4c0289aa885301c6126993eb,https://ntrs.nasa.gov/api/citations/19690018398/downloads/19690018398.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-022,downloaded_validated,200,487090,9,6b5978828c605f2d43d65bf1dfced705fc81a00748bb9c0c771962452de1d04d,https://elib.dlr.de/87623/1/rocket_ballon_2013_shefex.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-023,failed,403,,,,https://www.ideals.illinois.edu/items/14484/bitstreams/51394/data.pdf,HTTPError: HTTP Error 403: Forbidden
+RSP-024,downloaded_validated,200,8442405,114,93d38036bba35cfdf0a602a9ba0846d6a84528558f1f7144414adff9d62def65,https://amsdottorato.unibo.it/id/eprint/9878/1/PhD_Thesis.pdf,PDF structure and page count validated; article identity not reviewed
 RSP-025,not_checked_this_run,,,,,https://www.jstage.jst.go.jp/article/tastj/8/ists27/8_ists27_Pa_29/_pdf/-char/en,Rotating batch selection; this source was not tested in this run
 RSP-026,not_checked_this_run,,,,,https://www.mdpi.com/2226-4310/11/9/739/pdf,Rotating batch selection; this source was not tested in this run
 RSP-027,not_checked_this_run,,,,,https://www.eucass-proceedings.eu/articles/eucass/pdf/2012/01/eucass2p405.pdf,Rotating batch selection; this source was not tested in this run
@@ -141,52 +141,52 @@ RSP-139,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19960017260
 RSP-140,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19920066267,No public PDF listed at original source
 RSP-141,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19930066176,No public PDF listed at original source
 RSP-142,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19920066266,No public PDF listed at original source
-RSP-143,downloaded_validated,200,6616863,170,8433af88d00ce6ddd0fd054a109721850283260525df7c58ab009e25ba3246c2,https://ntrs.nasa.gov/api/citations/19960050012/downloads/19960050012.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-143,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19960050012/downloads/19960050012.pdf,Rotating batch selection; this source was not tested in this run
 RSP-144,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19960023634,No public PDF listed at original source
-RSP-145,downloaded_validated,200,1289974,28,f24c8aafc47b7a7a95e322d20976d63e50a55b630bc2c154efd051505fd56d21,https://ntrs.nasa.gov/api/citations/20040139910/downloads/20040139910.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-145,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20040139910/downloads/20040139910.pdf,Rotating batch selection; this source was not tested in this run
 RSP-146,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19950009913,No public PDF listed at original source
-RSP-147,downloaded_validated,200,21364699,126,59889c9f2338ca0f447ca62f40faa0b651df1b2c516e2cd44dfa29438c4f608d,https://ntrs.nasa.gov/api/citations/19920022306/downloads/19920022306.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-148,downloaded_validated,200,6929911,34,57639b0bb32d6ced57b3be88d70a6d90555dabdd3fb589c388b0bae82b23f03b,https://ntrs.nasa.gov/api/citations/20100035254/downloads/20100035254.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-147,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19920022306/downloads/19920022306.pdf,Rotating batch selection; this source was not tested in this run
+RSP-148,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20100035254/downloads/20100035254.pdf,Rotating batch selection; this source was not tested in this run
 RSP-149,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19740028545,No public PDF listed at original source
-RSP-150,downloaded_validated,200,6395895,11,d77cd5a17901ecc3f058ff06bbb0d565bfe59db5e8357cd7ec8bd08d277297e8,https://ntrs.nasa.gov/api/citations/20060047499/downloads/20060047499.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-151,downloaded_validated,200,3869624,84,22f62acd35023089cae7b6e6096ef70b897500ebfba489a59486d83e7bf50641,https://ntrs.nasa.gov/api/citations/19730013999/downloads/19730013999.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-152,downloaded_validated,200,494834,7,c1a91f6bdee398ca6359604d41c3eef7038232b85a02b2b70517643298733982,https://elib.dlr.de/124415/1/IAC-18.A2.5.4x44337.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-153,downloaded_validated,200,5746714,10,4061434f9a871fe7257312afd93aff5f241e4cb124e6f5cdebf7937b20d24573,https://elib.dlr.de/214653/1/engproc-126-00039.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-154,failed,401,,,,https://elib.dlr.de/128022/1/EUCASS2019-0241.pdf,HTTPError: HTTP Error 401: Unauthorized
-RSP-155,downloaded_validated,200,2813039,7,b8a10d21fe0c4bd7d503b62f731d108b0578beccbfc9d48519ef8bc59813aa64,https://elib.dlr.de/187866/1/A-082aicher.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-156,downloaded_validated,200,9462141,247,ab26292c83fef61b7c1dcb5be12d360cb35fe7fcabcba214334cdff642f58d81,https://elib.dlr.de/140137/1/gftrigo_thesis.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-157,downloaded_validated,200,1337171,48,5de61213e48138aa5ade5b01ecc19dd72cbb4273a4244a4787cd6650993eba7b,https://ntrs.nasa.gov/api/citations/19960029276/downloads/19960029276.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-158,downloaded_validated,200,490588,20,d4ed52cfafae933833cac62b959610bdb4286167ef06325712e9b4fed9bff652,https://ntrs.nasa.gov/api/citations/19960029277/downloads/19960029277.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-159,downloaded_validated,200,12798948,106,c979c13eb97e86434989d665ab245e34b3a4fed06f627dee2329cbd499abf6a3,https://ntrs.nasa.gov/api/citations/20070013536/downloads/20070013536.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-160,downloaded_validated,200,290259,2,10a2a6cf577b2a387d7bcd69c3e9eab495473a35ecb16a95ccd582c9e0a29201,https://ntrs.nasa.gov/api/citations/20160008023/downloads/20160008023.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-161,downloaded_validated,200,3875887,12,dc8c96754feaf89570fa98ad2ef917e7c2855b3b98fe832aebb9f865e8758ab9,https://ntrs.nasa.gov/api/citations/20200002413/downloads/20200002413.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-162,downloaded_validated,200,2332946,16,82cb78bb47809fa7e4c55217ff2f196ae90b34036058415c330856cedbbac313,https://ntrs.nasa.gov/api/citations/20190031937/downloads/20190031937.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-163,downloaded_validated,200,2214682,20,abbc3bcaf0162457895ed44bd0c70d3458a46430effcc682ad4171ea401d4a50,https://ntrs.nasa.gov/api/citations/20200002319/downloads/20200002319.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-164,downloaded_validated,200,3480920,18,2f52e41b93448170cf265c7a4103f5c8db21a9a895b7cedeb8dd2da69ff6bf76,https://ntrs.nasa.gov/api/citations/20210023718/downloads/AIAA_SciTech2022_TP2_NAVDQG.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-165,downloaded_validated,200,10179467,35,fe2f4515588d13b1c4420fc8446e9d4be18310026e0df9d68684fabb3b1012fa,https://ntrs.nasa.gov/api/citations/19680007625/downloads/19680007625.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-166,downloaded_validated,200,550208,1,5cad8b21fb4b0922f19c28b80a96ec8378aeecf55a5f107d1e18be8f4090ec2e,https://ntrs.nasa.gov/api/citations/20250004289/downloads/Vasquez_Vance_Spring2025Poster.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-167,downloaded_validated,200,1131614,40,7650bba95d57f1513abe60e8c4c8337cdd491af2b7853c3daf3d60bc586ea152,https://ntrs.nasa.gov/api/citations/19770020234/downloads/19770020234.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-168,downloaded_validated,200,3863477,30,ecb252d88bf4376b2f23612f7279efe43d7833b121d6bb295c124b7fc6dcd18e,https://ntrs.nasa.gov/api/citations/20090015075/downloads/20090015075.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-169,downloaded_validated,200,1856873,52,fc2e6e78fde992ffeddf90fae9a7328a85be7d79385edb447440ba2359798173,https://ntrs.nasa.gov/api/citations/19940012607/downloads/19940012607.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-170,downloaded_validated,200,12831945,140,b72d3ed1f17fee6940e6a759d78e8d6d118dfdbffe52124a6e9bb8000c23cfdd,https://ntrs.nasa.gov/api/citations/19760013126/downloads/19760013126.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-171,downloaded_validated,200,5572561,164,f2cd491d400ac2a3d8bbe9a52aa6e950ee606c504b4205494209c5ece1eb29f9,https://ntrs.nasa.gov/api/citations/19790020174/downloads/19790020174.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-172,downloaded_validated,200,33468496,522,f53956b7a73cc3963fa22f7e102e280d42f8bff1b82b14f6253a775a52c7d10f,https://ntrs.nasa.gov/api/citations/19900000855/downloads/19900000855.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-150,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20060047499/downloads/20060047499.pdf,Rotating batch selection; this source was not tested in this run
+RSP-151,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19730013999/downloads/19730013999.pdf,Rotating batch selection; this source was not tested in this run
+RSP-152,not_checked_this_run,,,,,https://elib.dlr.de/124415/1/IAC-18.A2.5.4x44337.pdf,Rotating batch selection; this source was not tested in this run
+RSP-153,not_checked_this_run,,,,,https://elib.dlr.de/214653/1/engproc-126-00039.pdf,Rotating batch selection; this source was not tested in this run
+RSP-154,not_checked_this_run,,,,,https://elib.dlr.de/128022/1/EUCASS2019-0241.pdf,Rotating batch selection; this source was not tested in this run
+RSP-155,not_checked_this_run,,,,,https://elib.dlr.de/187866/1/A-082aicher.pdf,Rotating batch selection; this source was not tested in this run
+RSP-156,not_checked_this_run,,,,,https://elib.dlr.de/140137/1/gftrigo_thesis.pdf,Rotating batch selection; this source was not tested in this run
+RSP-157,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19960029276/downloads/19960029276.pdf,Rotating batch selection; this source was not tested in this run
+RSP-158,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19960029277/downloads/19960029277.pdf,Rotating batch selection; this source was not tested in this run
+RSP-159,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20070013536/downloads/20070013536.pdf,Rotating batch selection; this source was not tested in this run
+RSP-160,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20160008023/downloads/20160008023.pdf,Rotating batch selection; this source was not tested in this run
+RSP-161,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20200002413/downloads/20200002413.pdf,Rotating batch selection; this source was not tested in this run
+RSP-162,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20190031937/downloads/20190031937.pdf,Rotating batch selection; this source was not tested in this run
+RSP-163,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20200002319/downloads/20200002319.pdf,Rotating batch selection; this source was not tested in this run
+RSP-164,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20210023718/downloads/AIAA_SciTech2022_TP2_NAVDQG.pdf,Rotating batch selection; this source was not tested in this run
+RSP-165,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19680007625/downloads/19680007625.pdf,Rotating batch selection; this source was not tested in this run
+RSP-166,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20250004289/downloads/Vasquez_Vance_Spring2025Poster.pdf,Rotating batch selection; this source was not tested in this run
+RSP-167,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19770020234/downloads/19770020234.pdf,Rotating batch selection; this source was not tested in this run
+RSP-168,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/20090015075/downloads/20090015075.pdf,Rotating batch selection; this source was not tested in this run
+RSP-169,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19940012607/downloads/19940012607.pdf,Rotating batch selection; this source was not tested in this run
+RSP-170,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19760013126/downloads/19760013126.pdf,Rotating batch selection; this source was not tested in this run
+RSP-171,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19790020174/downloads/19790020174.pdf,Rotating batch selection; this source was not tested in this run
+RSP-172,not_checked_this_run,,,,,https://ntrs.nasa.gov/api/citations/19900000855/downloads/19900000855.pdf,Rotating batch selection; this source was not tested in this run
 RSP-173,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19910052781,No public PDF listed at original source
 RSP-174,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19930000585,No public PDF listed at original source
 RSP-175,skipped_no_pdf,,,,,https://ntrs.nasa.gov/citations/19730038411,No public PDF listed at original source
-RSP-176,failed,401,,,,https://elib.dlr.de/218718/1/Poster_Oliver_Assenmacher_SC-HPC.pdf,HTTPError: HTTP Error 401: Unauthorized
-RSP-177,downloaded_validated,200,1976475,9,61986881c10cd0bb2e5d98ca6e811d08ea3dc051a1a850cd9109e518d967083f,https://elib.dlr.de/199279/1/SciTech___Fuel_Segmentation-1.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-178,downloaded_validated,200,2650495,10,2ee7660a0c121563877ec259aee5987d4a00676c3a33612011d2bbd89aabbda4,https://elib.dlr.de/203731/1/1-s2.0-S0094576524002042-main.pdf,PDF structure and page count validated; article identity not reviewed
-RSP-179,not_checked_this_run,,,,,https://elib.dlr.de/82082/1/SpaceTech_UA_2013_TSTO.pdf,Rotating batch selection; this source was not tested in this run
+RSP-176,not_checked_this_run,,,,,https://elib.dlr.de/218718/1/Poster_Oliver_Assenmacher_SC-HPC.pdf,Rotating batch selection; this source was not tested in this run
+RSP-177,not_checked_this_run,,,,,https://elib.dlr.de/199279/1/SciTech___Fuel_Segmentation-1.pdf,Rotating batch selection; this source was not tested in this run
+RSP-178,not_checked_this_run,,,,,https://elib.dlr.de/203731/1/1-s2.0-S0094576524002042-main.pdf,Rotating batch selection; this source was not tested in this run
+RSP-179,downloaded_validated,200,542075,13,e00a5b1de300d5b8df66503a28a498ec846a069d0a28c101248c00b61eda116e,https://elib.dlr.de/82082/1/SpaceTech_UA_2013_TSTO.pdf,PDF structure and page count validated; article identity not reviewed
 RSP-180,skipped_no_pdf,,,,,https://elib.dlr.de/220685/,No public PDF listed at original source
-RSP-181,not_checked_this_run,,,,,https://elib.dlr.de/225520/1/de-jong-cantarino2026%20JSCD%20ANM.pdf,Rotating batch selection; this source was not tested in this run
-RSP-182,not_checked_this_run,,,,,https://elib.dlr.de/199834/1/1-s2.0-S009457652400362X-main.pdf,Rotating batch selection; this source was not tested in this run
-RSP-183,not_checked_this_run,,,,,https://elib.dlr.de/215792/1/IJEMCP-47712.pdf,Rotating batch selection; this source was not tested in this run
-RSP-184,not_checked_this_run,,,,,https://elib.dlr.de/222025/1/IAC_2025_DLR_Global_Exhaust_Inventory_2024.pdf,Rotating batch selection; this source was not tested in this run
-RSP-185,not_checked_this_run,,,,,https://elib.dlr.de/219927/1/Bachelorarbeit_Melvin_Vollmann_Druck.pdf,Rotating batch selection; this source was not tested in this run
-RSP-186,not_checked_this_run,,,,,https://elib.dlr.de/217718/1/Oberndorfer_2025_Investigation%20of%20the%20Combustion%20Products%20of%20Ionic%20Liquid-Based%20Green%20Propellants%20Using%20Infrared%20Spectroscopy.pdf,Rotating batch selection; this source was not tested in this run
-RSP-187,not_checked_this_run,,,,,https://elib.dlr.de/218742/1/Sotic_paper_SUPAEROversion.pdf,Rotating batch selection; this source was not tested in this run
-RSP-188,not_checked_this_run,,,,,https://elib.dlr.de/221475/1/MA_Bruno_Mueller_final.pdf,Rotating batch selection; this source was not tested in this run
+RSP-181,downloaded_validated,200,1900225,24,012606684f5bd4758c4dd5a1f4f760c798d783b05f37b5623466392f61dd8760,https://elib.dlr.de/225520/1/de-jong-cantarino2026%20JSCD%20ANM.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-182,downloaded_validated,200,1556636,14,0c628d7ab99a2dd55efc3eeced1df6b386eeb64251381f8a35b556d6f1eb5d5e,https://elib.dlr.de/199834/1/1-s2.0-S009457652400362X-main.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-183,downloaded_validated,200,32202023,22,a5ac4e31ac5886039450754ef5d93f8413f7b067be201ad03029136a770a9ec5,https://elib.dlr.de/215792/1/IJEMCP-47712.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-184,failed,401,,,,https://elib.dlr.de/222025/1/IAC_2025_DLR_Global_Exhaust_Inventory_2024.pdf,HTTPError: HTTP Error 401: Unauthorized
+RSP-185,failed,401,,,,https://elib.dlr.de/219927/1/Bachelorarbeit_Melvin_Vollmann_Druck.pdf,HTTPError: HTTP Error 401: Unauthorized
+RSP-186,downloaded_validated,200,2621916,19,3155dde62c931925cef08d787485e60d3651d868e14c7a671dedc3a7a0a458c0,https://elib.dlr.de/217718/1/Oberndorfer_2025_Investigation%20of%20the%20Combustion%20Products%20of%20Ionic%20Liquid-Based%20Green%20Propellants%20Using%20Infrared%20Spectroscopy.pdf,PDF structure and page count validated; article identity not reviewed
+RSP-187,failed,401,,,,https://elib.dlr.de/218742/1/Sotic_paper_SUPAEROversion.pdf,HTTPError: HTTP Error 401: Unauthorized
+RSP-188,downloaded_validated,200,18501296,76,57a52524321728cc40d62ff4fe3152d700eb1de56694b884cf6277cafa096385,https://elib.dlr.de/221475/1/MA_Bruno_Mueller_final.pdf,PDF structure and page count validated; article identity not reviewed
 RSP-189,skipped_no_pdf,,,,,https://elib.dlr.de/213796/,No public PDF listed at original source
 RSP-190,skipped_no_pdf,,,,,https://elib.dlr.de/200476/,No public PDF listed at original source
 RSP-191,skipped_no_pdf,,,,,https://elib.dlr.de/229334/,No public PDF listed at original source
